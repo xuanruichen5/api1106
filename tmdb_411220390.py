@@ -52,11 +52,11 @@ button_revenue.pack(pady=15)
 root.mainloop()
 
 
-
 # print (response)
 # data = response.json()
 # print (data, type(data))
 # trial = data.get('adult')
 # print (trial)
+# test
 
 
